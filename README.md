@@ -5,7 +5,7 @@ A Slack bot for my channel #yoloooo on the Hack Club Slack. It welcomes people w
 ## Demo
 Join #yoloooo to see it in action: https://hackclub.enterprise.slack.com/archives/C0CTW57HWTB
 
-![Day 4 bot posting a goodbye, a private intro, and a welcome](screenshot.png)
+<img width="2560" height="1528" alt="Screenshot 2026-12-18 145148" src="https://github.com/user-attachments/assets/3fe4de98-5738-40ad-8ac6-34b69ab06dd0" />
 
 ## What it does
 - **Public welcome:** mentions new members in the channel when they join
