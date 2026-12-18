@@ -9,7 +9,8 @@ const app = new App({
 });
 
 (async () => {
-app.event('member_joined_channel', async ({event, say}) => {    
+app.event('member_joined_channel', async ({event, say, context}) => {
+    if (event.user === context.botUserId) return;    
     if(event.channel === process.env.CHANNEL_ID) {
         await say(`Welcome to the channel, <@${event.user}>!`);
     }
