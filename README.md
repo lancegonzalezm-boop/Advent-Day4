@@ -1,2 +1,30 @@
-# Advent Day4
+# Advent Day 4: Slack Welcomer Bot
 
+A Slack bot for my channel #yoloooo on the Hack Club Slack. It welcomes people when they join, sends them a private intro, and says goodbye when they leave. Made for Hack Club Advent, Day 4.
+
+## Demo
+Join #yoloooo to see it in action: https://hackclub.enterprise.slack.com/archives/C0CTW57HWTB
+
+![Day 4 bot posting a goodbye, a private intro, and a welcome](screenshot.png)
+
+## What it does
+- **Public welcome:** mentions new members in the channel when they join
+- **Private intro (extra feature 1):** sends a message only the new member can see, using `chat.postEphemeral`
+- **Goodbye message (extra feature 2):** posts a goodbye when someone leaves, using the `member_left_channel` event
+- **Ignores itself:** the bot skips its own join and leave events so it never welcomes itself
+
+Note: the private intro only shows up for the person who joined, and Slack removes it after they reload, so it won't stay in the channel history.
+
+## Built with
+- TypeScript
+- Slack Bolt for JavaScript
+- Vercel (`@vercel/slack-bolt`) for hosting
+- ngrok for testing locally
+
+## Environment variables
+- `SLACK_BOT_TOKEN`
+- `SLACK_SIGNING_SECRET`
+- `CHANNEL_ID`
+
+## Note
+Day 4 is my bot. "Advent Welcomer Thingy" in the channel is a different Advent bot that was added for testing, and it isn't part of this project.
